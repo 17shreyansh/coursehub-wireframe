@@ -1,0 +1,182 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificates - CourseHub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <header class="bg-white border-b border-gray-100">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">CourseHub</a>
+            <div class="flex items-center space-x-4">
+                <a href="catalog.html" class="text-gray-600 hover:text-blue-600 transition">Browse Courses</a>
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-400 to-indigo-600 rounded-full"></div>
+                    <span class="font-semibold">John Doe</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="flex">
+        <aside class="w-64 bg-white min-h-screen border-r border-gray-100">
+            <nav class="p-6 space-y-2">
+                <a href="dashboard.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-th-large mr-3"></i>Dashboard
+                </a>
+                <a href="my-courses.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-book mr-3"></i>My Courses
+                </a>
+                <a href="certificates.html" class="flex items-center px-4 py-3 bg-blue-50 text-blue-600 rounded-xl font-semibold">
+                    <i class="fas fa-certificate mr-3"></i>Certificates
+                </a>
+                <a href="profile.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-user mr-3"></i>Profile
+                </a>
+                <a href="settings.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-cog mr-3"></i>Settings
+                </a>
+                <a href="index.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-sign-out-alt mr-3"></i>Logout
+                </a>
+            </nav>
+        </aside>
+
+        <main class="flex-1 p-8">
+            <div class="mb-8">
+                <h1 class="text-4xl font-bold text-gray-900 mb-2">My Certificates</h1>
+                <p class="text-gray-600">Download and share your achievements</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white rounded-2xl border border-gray-200 p-6">
+                    <div class="text-sm text-gray-600 mb-2">Total Certificates</div>
+                    <div class="text-4xl font-bold text-gray-900">2</div>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 p-6">
+                    <div class="text-sm text-gray-600 mb-2">Courses Completed</div>
+                    <div class="text-4xl font-bold text-green-600">2</div>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 p-6">
+                    <div class="text-sm text-gray-600 mb-2">In Progress</div>
+                    <div class="text-4xl font-bold text-orange-600">3</div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-xl">
+                    <div class="bg-gradient-to-br from-blue-600 to-indigo-600 p-8 text-white relative">
+                        <div class="absolute top-4 right-4 text-6xl opacity-20"><i class="fas fa-award"></i></div>
+                        <div class="relative z-10">
+                            <div class="text-sm mb-2 font-medium">CERTIFICATE OF COMPLETION</div>
+                            <h3 class="text-2xl font-bold mb-4">Digital Marketing Complete Course</h3>
+                            <div class="border-t border-white/30 pt-4 mt-4">
+                                <div class="text-sm">Awarded to</div>
+                                <div class="text-xl font-bold">John Doe</div>
+                                <div class="text-sm mt-2">Completed: January 8, 2024</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-3">
+                            <button class="flex-1 bg-blue-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 transition">Download PDF</button>
+                            <button class="px-6 py-3 border-2 border-blue-600 text-blue-600 rounded-xl font-semibold hover:bg-blue-50 transition">Share</button>
+                        </div>
+                        <div class="mt-4 text-center">
+                            <a href="#" class="text-sm text-blue-600 hover:text-blue-700 font-medium">View Full Certificate <i class="fas fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-xl">
+                    <div class="bg-gradient-to-br from-green-600 to-teal-600 p-8 text-white relative">
+                        <div class="absolute top-4 right-4 text-6xl opacity-20"><i class="fas fa-award"></i></div>
+                        <div class="relative z-10">
+                            <div class="text-sm mb-2 font-medium">CERTIFICATE OF COMPLETION</div>
+                            <h3 class="text-2xl font-bold mb-4">JavaScript Algorithms & Data Structures</h3>
+                            <div class="border-t border-white/30 pt-4 mt-4">
+                                <div class="text-sm">Awarded to</div>
+                                <div class="text-xl font-bold">John Doe</div>
+                                <div class="text-sm mt-2">Completed: January 1, 2024</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-3">
+                            <button class="flex-1 bg-green-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-green-700 transition">Download PDF</button>
+                            <button class="px-6 py-3 border-2 border-green-600 text-green-600 rounded-xl font-semibold hover:bg-green-50 transition">Share</button>
+                        </div>
+                        <div class="mt-4 text-center">
+                            <a href="#" class="text-sm text-green-600 hover:text-green-700 font-medium">View Full Certificate <i class="fas fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">Almost There!</h2>
+                <div class="bg-white rounded-2xl border border-gray-200 p-6">
+                    <p class="text-gray-600 mb-6">Complete these courses to earn more certificates:</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between p-4 bg-gray-50 rounded-xl">
+                            <div class="flex-1">
+                                <h3 class="font-bold mb-2">Complete Web Development Bootcamp</h3>
+                                <div class="flex items-center">
+                                    <div class="flex-1 bg-gray-200 rounded-full h-2 mr-4">
+                                        <div class="bg-blue-600 h-2 rounded-full" style="width: 45%"></div>
+                                    </div>
+                                    <span class="text-sm font-semibold">45%</span>
+                                </div>
+                            </div>
+                            <a href="lesson-player.html" class="ml-6 px-6 py-2 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition">Continue</a>
+                        </div>
+
+                        <div class="flex items-center justify-between p-4 bg-gray-50 rounded-xl">
+                            <div class="flex-1">
+                                <h3 class="font-bold mb-2">UI/UX Design Masterclass</h3>
+                                <div class="flex items-center">
+                                    <div class="flex-1 bg-gray-200 rounded-full h-2 mr-4">
+                                        <div class="bg-pink-600 h-2 rounded-full" style="width: 72%"></div>
+                                    </div>
+                                    <span class="text-sm font-semibold">72%</span>
+                                </div>
+                            </div>
+                            <a href="lesson-player.html" class="ml-6 px-6 py-2 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition">Continue</a>
+                        </div>
+
+                        <div class="flex items-center justify-between p-4 bg-gray-50 rounded-xl">
+                            <div class="flex-1">
+                                <h3 class="font-bold mb-2">Python for Data Science</h3>
+                                <div class="flex items-center">
+                                    <div class="flex-1 bg-gray-200 rounded-full h-2 mr-4">
+                                        <div class="bg-green-600 h-2 rounded-full" style="width: 28%"></div>
+                                    </div>
+                                    <span class="text-sm font-semibold">28%</span>
+                                </div>
+                            </div>
+                            <a href="lesson-player.html" class="ml-6 px-6 py-2 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition">Continue</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl p-8 text-white text-center">
+                <h2 class="text-2xl font-bold mb-4">Share Your Achievements</h2>
+                <p class="mb-6">Let the world know about your accomplishments. Share your certificates on social media!</p>
+                <div class="flex justify-center space-x-4">
+                    <button class="px-6 py-3 bg-white text-blue-600 rounded-xl font-semibold hover:bg-gray-100 transition">Share on LinkedIn</button>
+                    <button class="px-6 py-3 bg-white/20 text-white rounded-xl font-semibold hover:bg-white/30 transition">Share on Twitter</button>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
+

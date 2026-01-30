@@ -1,0 +1,226 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses - CourseHub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <header class="bg-white border-b border-gray-100">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">CourseHub</a>
+            <div class="flex items-center space-x-4">
+                <a href="catalog.html" class="text-gray-600 hover:text-blue-600 transition">Browse Courses</a>
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-400 to-indigo-600 rounded-full"></div>
+                    <span class="font-semibold">John Doe</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="flex">
+        <aside class="w-64 bg-white min-h-screen border-r border-gray-100">
+            <nav class="p-6 space-y-2">
+                <a href="dashboard.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-th-large mr-3"></i>Dashboard
+                </a>
+                <a href="my-courses.html" class="flex items-center px-4 py-3 bg-blue-50 text-blue-600 rounded-xl font-semibold">
+                    <i class="fas fa-book mr-3"></i>My Courses
+                </a>
+                <a href="certificates.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-certificate mr-3"></i>Certificates
+                </a>
+                <a href="profile.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-user mr-3"></i>Profile
+                </a>
+                <a href="settings.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-cog mr-3"></i>Settings
+                </a>
+                <a href="index.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-sign-out-alt mr-3"></i>Logout
+                </a>
+            </nav>
+        </aside>
+
+        <main class="flex-1 p-8">
+            <div class="mb-8">
+                <h1 class="text-4xl font-bold text-gray-900 mb-6">My Courses</h1>
+                
+                <div class="flex space-x-4 border-b border-gray-200">
+                    <button onclick="showTab('all')" id="tab-all" class="px-6 py-3 font-semibold border-b-2 border-blue-600 text-blue-600">All Courses (5)</button>
+                    <button onclick="showTab('progress')" id="tab-progress" class="px-6 py-3 font-semibold text-gray-600 hover:text-gray-900 transition">In Progress (3)</button>
+                    <button onclick="showTab('completed')" id="tab-completed" class="px-6 py-3 font-semibold text-gray-600 hover:text-gray-900 transition">Completed (2)</button>
+                </div>
+            </div>
+
+            <div id="content-all" class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-xl transition">
+                    <div class="bg-gradient-to-br from-blue-500 to-indigo-600 h-40 flex items-center justify-center">
+                        <i class="fas fa-code text-white text-6xl opacity-30"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-sm bg-orange-100 text-orange-600 px-3 py-1 rounded-full font-semibold">In Progress</span>
+                            <span class="text-sm text-gray-600">Last accessed: 2 hours ago</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Complete Web Development Bootcamp</h3>
+                        <p class="text-sm text-gray-600 mb-4">Current: Section 3 - React Development</p>
+                        <div class="mb-4">
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="text-gray-600">Progress</span>
+                                <span class="font-semibold">45% Complete</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-blue-600 h-3 rounded-full" style="width: 45%"></div>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="lesson-player.html" class="flex-1 bg-blue-600 text-white text-center px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 transition">Continue Learning</a>
+                            <button class="px-4 py-3 border border-gray-300 rounded-xl hover:bg-gray-50 transition"><i class="fas fa-ellipsis-v"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-xl transition">
+                    <div class="bg-gradient-to-br from-green-500 to-teal-600 h-40 flex items-center justify-center">
+                        <i class="fas fa-chart-line text-white text-6xl opacity-30"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-sm bg-orange-100 text-orange-600 px-3 py-1 rounded-full font-semibold">In Progress</span>
+                            <span class="text-sm text-gray-600">Last accessed: 1 day ago</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Python for Data Science</h3>
+                        <p class="text-sm text-gray-600 mb-4">Current: Section 2 - Data Analysis with Pandas</p>
+                        <div class="mb-4">
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="text-gray-600">Progress</span>
+                                <span class="font-semibold">28% Complete</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-green-600 h-3 rounded-full" style="width: 28%"></div>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="lesson-player.html" class="flex-1 bg-blue-600 text-white text-center px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 transition">Continue Learning</a>
+                            <button class="px-4 py-3 border border-gray-300 rounded-xl hover:bg-gray-50 transition"><i class="fas fa-ellipsis-v"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-xl transition">
+                    <div class="bg-gradient-to-br from-pink-500 to-rose-600 h-40 flex items-center justify-center">
+                        <i class="fas fa-palette text-white text-6xl opacity-30"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-sm bg-orange-100 text-orange-600 px-3 py-1 rounded-full font-semibold">In Progress</span>
+                            <span class="text-sm text-gray-600">Last accessed: 3 days ago</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">UI/UX Design Masterclass</h3>
+                        <p class="text-sm text-gray-600 mb-4">Current: Section 5 - Advanced Prototyping</p>
+                        <div class="mb-4">
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="text-gray-600">Progress</span>
+                                <span class="font-semibold">72% Complete</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-pink-600 h-3 rounded-full" style="width: 72%"></div>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="lesson-player.html" class="flex-1 bg-blue-600 text-white text-center px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 transition">Continue Learning</a>
+                            <button class="px-4 py-3 border border-gray-300 rounded-xl hover:bg-gray-50 transition"><i class="fas fa-ellipsis-v"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-xl transition">
+                    <div class="bg-gradient-to-br from-blue-500 to-cyan-600 h-40 flex items-center justify-center">
+                        <i class="fas fa-bullhorn text-white text-6xl opacity-30"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-sm bg-green-100 text-green-600 px-3 py-1 rounded-full font-semibold flex items-center"><i class="fas fa-check mr-1"></i>Completed</span>
+                            <span class="text-sm text-gray-600">Completed: 1 week ago</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Digital Marketing Complete Course</h3>
+                        <p class="text-sm text-gray-600 mb-4">All sections completed</p>
+                        <div class="mb-4">
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="text-gray-600">Progress</span>
+                                <span class="font-semibold text-green-600">100% Complete</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-green-600 h-3 rounded-full" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="certificates.html" class="flex-1 border-2 border-blue-600 text-blue-600 text-center px-6 py-3 rounded-xl font-semibold hover:bg-blue-50 transition">View Certificate</a>
+                            <button class="px-4 py-3 border border-gray-300 rounded-xl hover:bg-gray-50 transition"><i class="fas fa-ellipsis-v"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-xl transition">
+                    <div class="bg-gradient-to-br from-orange-500 to-red-600 h-40 flex items-center justify-center">
+                        <i class="fas fa-code text-white text-6xl opacity-30"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-sm bg-green-100 text-green-600 px-3 py-1 rounded-full font-semibold flex items-center"><i class="fas fa-check mr-1"></i>Completed</span>
+                            <span class="text-sm text-gray-600">Completed: 2 weeks ago</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">JavaScript Algorithms & Data Structures</h3>
+                        <p class="text-sm text-gray-600 mb-4">All sections completed</p>
+                        <div class="mb-4">
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="text-gray-600">Progress</span>
+                                <span class="font-semibold text-green-600">100% Complete</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-green-600 h-3 rounded-full" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="certificates.html" class="flex-1 border-2 border-blue-600 text-blue-600 text-center px-6 py-3 rounded-xl font-semibold hover:bg-blue-50 transition">View Certificate</a>
+                            <button class="px-4 py-3 border border-gray-300 rounded-xl hover:bg-gray-50 transition"><i class="fas fa-ellipsis-v"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="content-progress" class="hidden">
+                <p class="text-gray-600">Showing only courses in progress...</p>
+            </div>
+
+            <div id="content-completed" class="hidden">
+                <p class="text-gray-600">Showing only completed courses...</p>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function showTab(tab) {
+            document.getElementById('content-all').classList.add('hidden');
+            document.getElementById('content-progress').classList.add('hidden');
+            document.getElementById('content-completed').classList.add('hidden');
+            
+            document.getElementById('tab-all').classList.remove('border-blue-600', 'text-blue-600');
+            document.getElementById('tab-progress').classList.remove('border-blue-600', 'text-blue-600');
+            document.getElementById('tab-completed').classList.remove('border-blue-600', 'text-blue-600');
+            
+            document.getElementById('content-' + tab).classList.remove('hidden');
+            document.getElementById('tab-' + tab).classList.add('border-blue-600', 'text-blue-600', 'border-b-2');
+        }
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,215 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - CourseHub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <header class="bg-white border-b border-gray-100">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">CourseHub</a>
+            <div class="flex items-center space-x-4">
+                <a href="catalog.html" class="text-gray-600 hover:text-blue-600 transition">Browse Courses</a>
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-400 to-indigo-600 rounded-full"></div>
+                    <span class="font-semibold">John Doe</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="flex">
+        <aside class="w-64 bg-white min-h-screen border-r border-gray-100">
+            <nav class="p-6 space-y-2">
+                <a href="dashboard.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-th-large mr-3"></i>Dashboard
+                </a>
+                <a href="my-courses.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-book mr-3"></i>My Courses
+                </a>
+                <a href="certificates.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-certificate mr-3"></i>Certificates
+                </a>
+                <a href="profile.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-user mr-3"></i>Profile
+                </a>
+                <a href="settings.html" class="flex items-center px-4 py-3 bg-blue-50 text-blue-600 rounded-xl font-semibold">
+                    <i class="fas fa-cog mr-3"></i>Settings
+                </a>
+                <a href="index.html" class="flex items-center px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-sign-out-alt mr-3"></i>Logout
+                </a>
+            </nav>
+        </aside>
+
+        <main class="flex-1 p-8">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl font-bold text-gray-900 mb-8">Account Settings</h1>
+
+                <div class="bg-white rounded-2xl border border-gray-200 p-8 mb-6">
+                    <h2 class="text-xl font-bold mb-6">Change Password</h2>
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-900 mb-2">Current Password</label>
+                            <input type="password" placeholder="••••••••" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-900 mb-2">New Password</label>
+                            <input type="password" placeholder="••••••••" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-900 mb-2">Confirm New Password</label>
+                            <input type="password" placeholder="••••••••" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                        </div>
+
+                        <button type="submit" class="px-6 py-3 bg-blue-600 text-white rounded-xl font-semibold hover:bg-blue-700 transition">Update Password</button>
+                    </form>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-gray-200 p-8 mb-6">
+                    <h2 class="text-xl font-bold mb-6">Email Preferences</h2>
+                    <div class="space-y-4">
+                        <label class="flex items-center justify-between p-4 border border-gray-200 rounded-xl cursor-pointer hover:bg-gray-50 transition">
+                            <div>
+                                <div class="font-semibold">Course Updates</div>
+                                <div class="text-sm text-gray-600">Get notified about new lessons and content</div>
+                            </div>
+                            <input type="checkbox" checked class="w-5 h-5 text-blue-600 rounded focus:ring-blue-600">
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 border border-gray-200 rounded-xl cursor-pointer hover:bg-gray-50 transition">
+                            <div>
+                                <div class="font-semibold">Marketing Emails</div>
+                                <div class="text-sm text-gray-600">Receive news about new courses and promotions</div>
+                            </div>
+                            <input type="checkbox" checked class="w-5 h-5 text-blue-600 rounded focus:ring-blue-600">
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 border border-gray-200 rounded-xl cursor-pointer hover:bg-gray-50 transition">
+                            <div>
+                                <div class="font-semibold">Weekly Summary</div>
+                                <div class="text-sm text-gray-600">Get a weekly summary of your learning progress</div>
+                            </div>
+                            <input type="checkbox" class="w-5 h-5 text-blue-600 rounded focus:ring-blue-600">
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 border border-gray-200 rounded-xl cursor-pointer hover:bg-gray-50 transition">
+                            <div>
+                                <div class="font-semibold">Comments & Replies</div>
+                                <div class="text-sm text-gray-600">Get notified when someone replies to your comments</div>
+                            </div>
+                            <input type="checkbox" checked class="w-5 h-5 text-blue-600 rounded focus:ring-blue-600">
+                        </label>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-gray-200 p-8 mb-6">
+                    <h2 class="text-xl font-bold mb-6">Notification Settings</h2>
+                    <div class="space-y-4">
+                        <label class="flex items-center justify-between p-4 border border-gray-200 rounded-xl cursor-pointer hover:bg-gray-50 transition">
+                            <div>
+                                <div class="font-semibold">Push Notifications</div>
+                                <div class="text-sm text-gray-600">Receive push notifications on your devices</div>
+                            </div>
+                            <input type="checkbox" checked class="w-5 h-5 text-blue-600 rounded focus:ring-blue-600">
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 border border-gray-200 rounded-xl cursor-pointer hover:bg-gray-50 transition">
+                            <div>
+                                <div class="font-semibold">SMS Notifications</div>
+                                <div class="text-sm text-gray-600">Get important updates via text message</div>
+                            </div>
+                            <input type="checkbox" class="w-5 h-5 text-blue-600 rounded focus:ring-blue-600">
+                        </label>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-gray-200 p-8 mb-6">
+                    <h2 class="text-xl font-bold mb-6">Privacy Settings</h2>
+                    <div class="space-y-4">
+                        <label class="flex items-center justify-between p-4 border border-gray-200 rounded-xl cursor-pointer hover:bg-gray-50 transition">
+                            <div>
+                                <div class="font-semibold">Profile Visibility</div>
+                                <div class="text-sm text-gray-600">Make your profile visible to other students</div>
+                            </div>
+                            <input type="checkbox" checked class="w-5 h-5 text-blue-600 rounded focus:ring-blue-600">
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 border border-gray-200 rounded-xl cursor-pointer hover:bg-gray-50 transition">
+                            <div>
+                                <div class="font-semibold">Show Learning Progress</div>
+                                <div class="text-sm text-gray-600">Display your course progress publicly</div>
+                            </div>
+                            <input type="checkbox" class="w-5 h-5 text-blue-600 rounded focus:ring-blue-600">
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 border border-gray-200 rounded-xl cursor-pointer hover:bg-gray-50 transition">
+                            <div>
+                                <div class="font-semibold">Show Certificates</div>
+                                <div class="text-sm text-gray-600">Allow others to view your earned certificates</div>
+                            </div>
+                            <input type="checkbox" checked class="w-5 h-5 text-blue-600 rounded focus:ring-blue-600">
+                        </label>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-gray-200 p-8 mb-6">
+                    <h2 class="text-xl font-bold mb-6">Language & Region</h2>
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-900 mb-2">Language</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                                <option>English</option>
+                                <option>Spanish</option>
+                                <option>French</option>
+                                <option>German</option>
+                                <option>Chinese</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-900 mb-2">Timezone</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                                <option>Pacific Time (PT)</option>
+                                <option>Mountain Time (MT)</option>
+                                <option>Central Time (CT)</option>
+                                <option>Eastern Time (ET)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-red-50 border-2 border-red-200 rounded-2xl p-8">
+                    <h2 class="text-xl font-bold text-red-900 mb-6">Danger Zone</h2>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <div class="font-semibold text-red-900">Logout All Sessions</div>
+                                <div class="text-sm text-red-700">Sign out from all devices except this one</div>
+                            </div>
+                            <button class="px-6 py-2 border-2 border-red-600 text-red-600 rounded-xl font-semibold hover:bg-red-50 transition">Logout All</button>
+                        </div>
+                        
+                        <div class="border-t border-red-200 pt-4 flex items-center justify-between">
+                            <div>
+                                <div class="font-semibold text-red-900">Delete Account</div>
+                                <div class="text-sm text-red-700">Permanently delete your account and all data</div>
+                            </div>
+                            <button class="px-6 py-2 bg-red-600 text-white rounded-xl font-semibold hover:bg-red-700 transition">Delete Account</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
+

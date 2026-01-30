@@ -1,0 +1,526 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Your Skills - Premium Online Courses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Announcement Bar -->
+    <div class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white text-center py-3 px-4 text-sm font-medium">
+        <i class="fas fa-bolt mr-2"></i>Limited Time: Get 30% OFF on all courses - Use code LEARN30
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50 backdrop-blur-lg bg-white/90">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+            <div class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">CourseHub</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-900 font-medium hover:text-blue-600 transition">Home</a>
+                <a href="catalog.html" class="text-gray-600 hover:text-blue-600 transition">Courses</a>
+                <a href="about.html" class="text-gray-600 hover:text-blue-600 transition">About</a>
+                <a href="contact.html" class="text-gray-600 hover:text-blue-600 transition">Contact</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="dashboard.html" class="text-gray-600 hover:text-blue-600 transition">Dashboard</a>
+                <a href="login.html" class="text-gray-600 hover:text-blue-600 transition">Login</a>
+                <a href="register.html" class="bg-blue-600 text-white px-6 py-2.5 rounded-lg hover:bg-blue-700 transition font-medium">Get Started</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <div class="inline-block bg-blue-50 text-blue-600 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                    <i class="fas fa-star mr-2"></i>Trusted by 50,000+ Students
+                </div>
+                <h1 class="text-6xl font-bold text-gray-900 leading-tight mb-6">Transform Your Career with Expert-Led Courses</h1>
+                <p class="text-xl text-gray-600 mb-8 leading-relaxed">Learn in-demand skills from industry professionals. Build real projects. Get certified.</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="catalog.html" class="bg-blue-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-blue-700 transition text-center shadow-lg shadow-blue-600/30">Browse Courses</a>
+                    <button onclick="openModal()" class="border-2 border-gray-300 text-gray-700 px-8 py-4 rounded-xl text-lg font-semibold hover:border-gray-400 transition text-center">
+                        <i class="fas fa-play mr-2"></i>Watch Preview
+                    </button>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute inset-0 bg-gradient-to-br from-blue-400 to-indigo-600 rounded-3xl transform rotate-3"></div>
+                <div class="relative bg-white rounded-3xl shadow-2xl p-8 flex items-center justify-center h-96">
+                    <i class="fas fa-play-circle text-blue-600 text-8xl opacity-20"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="bg-gray-50 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-gray-900 mb-2">50K+</div>
+                    <div class="text-gray-600 font-medium">Students Enrolled</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-gray-900 mb-2">200+</div>
+                    <div class="text-gray-600 font-medium">Expert Courses</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-gray-900 mb-2">95%</div>
+                    <div class="text-gray-600 font-medium">Success Rate</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-gray-900 mb-2">4.8/5</div>
+                    <div class="text-gray-600 font-medium">Average Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preview Video -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <div class="text-center mb-12">
+            <h2 class="text-5xl font-bold text-gray-900 mb-4">See What You'll Learn</h2>
+            <p class="text-xl text-gray-600">Watch a quick preview of our teaching style</p>
+        </div>
+        <div class="relative bg-gradient-to-br from-gray-900 to-gray-800 rounded-3xl h-96 flex items-center justify-center mb-8 shadow-2xl overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-br from-blue-600/20 to-indigo-600/20"></div>
+            <button class="relative z-10 w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition">
+                <i class="fas fa-play text-blue-600 text-2xl ml-1"></i>
+            </button>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="flex items-center justify-center space-x-3">
+                <i class="fas fa-check-circle text-green-500 text-xl"></i>
+                <span class="text-gray-700 font-medium">Step-by-step guidance</span>
+            </div>
+            <div class="flex items-center justify-center space-x-3">
+                <i class="fas fa-check-circle text-green-500 text-xl"></i>
+                <span class="text-gray-700 font-medium">Real-world projects</span>
+            </div>
+            <div class="flex items-center justify-center space-x-3">
+                <i class="fas fa-check-circle text-green-500 text-xl"></i>
+                <span class="text-gray-700 font-medium">Lifetime access</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Outcomes -->
+    <section class="bg-white py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-5xl font-bold text-gray-900 text-center mb-16">What You'll Achieve</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group p-8 rounded-2xl border border-gray-200 hover:border-blue-600 hover:shadow-xl transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition">
+                        <i class="fas fa-bullseye text-blue-600 text-2xl group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Master Core Skills</h3>
+                    <p class="text-gray-600 leading-relaxed">Build a solid foundation in your chosen field</p>
+                </div>
+                <div class="group p-8 rounded-2xl border border-gray-200 hover:border-blue-600 hover:shadow-xl transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition">
+                        <i class="fas fa-briefcase text-blue-600 text-2xl group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Build Portfolio</h3>
+                    <p class="text-gray-600 leading-relaxed">Create real projects to showcase your work</p>
+                </div>
+                <div class="group p-8 rounded-2xl border border-gray-200 hover:border-blue-600 hover:shadow-xl transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition">
+                        <i class="fas fa-certificate text-blue-600 text-2xl group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Get Certified</h3>
+                    <p class="text-gray-600 leading-relaxed">Earn recognized certificates of completion</p>
+                </div>
+                <div class="group p-8 rounded-2xl border border-gray-200 hover:border-blue-600 hover:shadow-xl transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition">
+                        <i class="fas fa-rocket text-blue-600 text-2xl group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Career Growth</h3>
+                    <p class="text-gray-600 leading-relaxed">Advance your career with in-demand skills</p>
+                </div>
+                <div class="group p-8 rounded-2xl border border-gray-200 hover:border-blue-600 hover:shadow-xl transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition">
+                        <i class="fas fa-users text-blue-600 text-2xl group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Join Community</h3>
+                    <p class="text-gray-600 leading-relaxed">Connect with thousands of learners</p>
+                </div>
+                <div class="group p-8 rounded-2xl border border-gray-200 hover:border-blue-600 hover:shadow-xl transition">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition">
+                        <i class="fas fa-clock text-blue-600 text-2xl group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Learn at Your Pace</h3>
+                    <p class="text-gray-600 leading-relaxed">Study anytime, anywhere, on any device</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum -->
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <h2 class="text-5xl font-bold text-gray-900 text-center mb-16">Course Curriculum</h2>
+        <div class="space-y-4">
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-lg transition">
+                <button onclick="toggleAccordion('module1')" class="w-full px-8 py-6 flex items-center justify-between text-left">
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900">Module 1: Getting Started</h3>
+                        <p class="text-gray-600 text-sm mt-1 font-medium">8 lessons • 2h 30m</p>
+                    </div>
+                    <i id="icon-module1" class="fas fa-plus text-gray-400 text-xl"></i>
+                </button>
+                <div id="module1" class="hidden px-8 pb-6 space-y-3">
+                    <div class="flex items-center justify-between py-3 border-t border-gray-100">
+                        <span class="text-gray-700">1.1 Introduction to the Course</span>
+                        <span class="text-blue-600 text-sm font-semibold">Preview</span>
+                    </div>
+                    <div class="flex items-center justify-between py-3 border-t border-gray-100">
+                        <span class="text-gray-700">1.2 Setting Up Your Environment</span>
+                        <span class="text-gray-400 text-sm flex items-center"><i class="fas fa-lock mr-2"></i>Locked</span>
+                    </div>
+                    <div class="flex items-center justify-between py-3 border-t border-gray-100">
+                        <span class="text-gray-700">1.3 Core Concepts Overview</span>
+                        <span class="text-gray-400 text-sm flex items-center"><i class="fas fa-lock mr-2"></i>Locked</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-lg transition">
+                <button onclick="toggleAccordion('module2')" class="w-full px-8 py-6 flex items-center justify-between text-left">
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900">Module 2: Fundamentals</h3>
+                        <p class="text-gray-600 text-sm mt-1 font-medium">12 lessons • 4h 15m</p>
+                    </div>
+                    <i id="icon-module2" class="fas fa-plus text-gray-400 text-xl"></i>
+                </button>
+                <div id="module2" class="hidden px-8 pb-6">
+                    <p class="text-gray-600 py-3 border-t border-gray-100">Content locked until enrollment</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-lg transition">
+                <button onclick="toggleAccordion('module3')" class="w-full px-8 py-6 flex items-center justify-between text-left">
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900">Module 3: Advanced Techniques</h3>
+                        <p class="text-gray-600 text-sm mt-1 font-medium">15 lessons • 5h 45m</p>
+                    </div>
+                    <i id="icon-module3" class="fas fa-plus text-gray-400 text-xl"></i>
+                </button>
+                <div id="module3" class="hidden px-8 pb-6">
+                    <p class="text-gray-600 py-3 border-t border-gray-100">Content locked until enrollment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructor -->
+    <section class="bg-gray-50 py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-blue-400 to-indigo-600 rounded-3xl transform -rotate-3"></div>
+                    <div class="relative bg-white rounded-3xl shadow-2xl h-96"></div>
+                </div>
+                <div>
+                    <h2 class="text-5xl font-bold text-gray-900 mb-6">Learn from Industry Experts</h2>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">Our instructors have 15+ years of experience and have trained over 100,000 students worldwide.</p>
+                    <div class="grid grid-cols-3 gap-6 mb-8">
+                        <div>
+                            <div class="text-4xl font-bold text-gray-900">15+</div>
+                            <div class="text-sm text-gray-600 font-medium">Years Experience</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold text-gray-900">100K+</div>
+                            <div class="text-sm text-gray-600 font-medium">Students Taught</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold text-gray-900">50+</div>
+                            <div class="text-sm text-gray-600 font-medium">Courses Created</div>
+                        </div>
+                    </div>
+                    <a href="about.html" class="text-blue-600 font-semibold hover:text-blue-700 inline-flex items-center">
+                        Learn more about our instructors <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <h2 class="text-5xl font-bold text-gray-900 text-center mb-16">What Our Students Say</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl border border-gray-200 hover:shadow-xl transition">
+                <div class="flex items-center mb-6">
+                    <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-indigo-600 rounded-full mr-4"></div>
+                    <div>
+                        <div class="font-bold text-gray-900">Sarah Johnson</div>
+                        <div class="text-yellow-500 text-sm">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-gray-600 leading-relaxed">"This course completely transformed my career. The content is practical and the instructor explains everything clearly."</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl border border-gray-200 hover:shadow-xl transition">
+                <div class="flex items-center mb-6">
+                    <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-indigo-600 rounded-full mr-4"></div>
+                    <div>
+                        <div class="font-bold text-gray-900">Michael Chen</div>
+                        <div class="text-yellow-500 text-sm">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-gray-600 leading-relaxed">"Best investment I've made in my education. The projects helped me build a portfolio that landed me my dream job."</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl border border-gray-200 hover:shadow-xl transition">
+                <div class="flex items-center mb-6">
+                    <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-indigo-600 rounded-full mr-4"></div>
+                    <div>
+                        <div class="font-bold text-gray-900">Emily Rodriguez</div>
+                        <div class="text-yellow-500 text-sm">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-gray-600 leading-relaxed">"The support and community are amazing. I never felt alone in my learning journey. Highly recommended!"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You Get -->
+    <section class="bg-gray-50 py-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-5xl font-bold text-gray-900 text-center mb-12">Everything You Need to Succeed</h2>
+            <div class="bg-white rounded-3xl p-10 border border-gray-200 shadow-xl">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                        <div>
+                            <div class="font-bold text-gray-900 mb-1">Lifetime Access</div>
+                            <div class="text-gray-600 text-sm">Learn at your own pace, forever</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                        <div>
+                            <div class="font-bold text-gray-900 mb-1">Downloadable Resources</div>
+                            <div class="text-gray-600 text-sm">Code files, templates, and guides</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                        <div>
+                            <div class="font-bold text-gray-900 mb-1">Certificate of Completion</div>
+                            <div class="text-gray-600 text-sm">Showcase your achievement</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                        <div>
+                            <div class="font-bold text-gray-900 mb-1">Free Updates</div>
+                            <div class="text-gray-600 text-sm">Get new content as it's added</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                        <div>
+                            <div class="font-bold text-gray-900 mb-1">Community Access</div>
+                            <div class="text-gray-600 text-sm">Connect with fellow learners</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                        <div>
+                            <div class="font-bold text-gray-900 mb-1">Mobile & Desktop</div>
+                            <div class="text-gray-600 text-sm">Learn on any device</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <h2 class="text-5xl font-bold text-gray-900 text-center mb-16">Start Learning Today</h2>
+        <div class="bg-white rounded-3xl shadow-2xl p-12 border-2 border-blue-600 relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-blue-600 text-white px-6 py-2 text-sm font-bold">POPULAR</div>
+            <div class="text-center mb-8">
+                <div class="text-gray-600 mb-2 font-medium">Complete Course Bundle</div>
+                <div class="text-6xl font-bold text-gray-900 mb-2">₹14,999</div>
+                <div class="text-gray-600">One-time payment • Lifetime access</div>
+            </div>
+            <ul class="space-y-4 mb-8">
+                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-3"></i><span class="text-gray-700">All course modules and lessons</span></li>
+                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-3"></i><span class="text-gray-700">Downloadable resources and templates</span></li>
+                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-3"></i><span class="text-gray-700">Certificate of completion</span></li>
+                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-3"></i><span class="text-gray-700">Lifetime updates and new content</span></li>
+                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-3"></i><span class="text-gray-700">Priority support</span></li>
+            </ul>
+            <a href="checkout.html" class="block w-full bg-blue-600 text-white text-center px-8 py-4 rounded-xl text-xl font-semibold hover:bg-blue-700 transition mb-4 shadow-lg shadow-blue-600/30">Enroll Now</a>
+            <p class="text-center text-sm text-gray-600 flex items-center justify-center"><i class="fas fa-shield-alt mr-2"></i>30-day money-back guarantee</p>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="bg-white py-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-5xl font-bold text-gray-900 text-center mb-16">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-2xl overflow-hidden">
+                    <button onclick="toggleAccordion('faq1')" class="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-gray-50 transition">
+                        <span class="font-bold text-gray-900">How long do I have access to the course?</span>
+                        <i id="icon-faq1" class="fas fa-plus text-gray-400"></i>
+                    </button>
+                    <div id="faq1" class="hidden px-8 pb-6 text-gray-600 leading-relaxed">
+                        You have lifetime access to all course materials. Learn at your own pace and revisit content anytime.
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-2xl overflow-hidden">
+                    <button onclick="toggleAccordion('faq2')" class="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-gray-50 transition">
+                        <span class="font-bold text-gray-900">What if I'm not satisfied with the course?</span>
+                        <i id="icon-faq2" class="fas fa-plus text-gray-400"></i>
+                    </button>
+                    <div id="faq2" class="hidden px-8 pb-6 text-gray-600 leading-relaxed">
+                        We offer a 30-day money-back guarantee. If you're not satisfied, contact us for a full refund.
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-2xl overflow-hidden">
+                    <button onclick="toggleAccordion('faq3')" class="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-gray-50 transition">
+                        <span class="font-bold text-gray-900">Do I need any prior experience?</span>
+                        <i id="icon-faq3" class="fas fa-plus text-gray-400"></i>
+                    </button>
+                    <div id="faq3" class="hidden px-8 pb-6 text-gray-600 leading-relaxed">
+                        No prior experience required. We start from the basics and gradually progress to advanced topics.
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-2xl overflow-hidden">
+                    <button onclick="toggleAccordion('faq4')" class="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-gray-50 transition">
+                        <span class="font-bold text-gray-900">Will I receive a certificate?</span>
+                        <i id="icon-faq4" class="fas fa-plus text-gray-400"></i>
+                    </button>
+                    <div id="faq4" class="hidden px-8 pb-6 text-gray-600 leading-relaxed">
+                        Yes! Upon completion, you'll receive a certificate that you can share on LinkedIn and your resume.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="bg-gradient-to-r from-blue-600 to-indigo-600 py-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-5xl font-bold text-white mb-6">Ready to Transform Your Career?</h2>
+            <p class="text-xl text-blue-100 mb-8">Join 50,000+ students who are already learning with us</p>
+            <a href="register.html" class="inline-block bg-white text-blue-600 px-12 py-4 rounded-xl text-xl font-semibold hover:bg-gray-100 transition shadow-xl">Start Learning Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent mb-4">CourseHub</div>
+                    <p class="text-sm leading-relaxed">Empowering learners worldwide with premium online education.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white mb-4">Courses</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Web Development</a></li>
+                        <li><a href="#" class="hover:text-white transition">Data Science</a></li>
+                        <li><a href="#" class="hover:text-white transition">Design</a></li>
+                        <li><a href="#" class="hover:text-white transition">Business</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white mb-4">Company</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white mb-4">Support</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-sm">© 2024 CourseHub. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="videoModal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-4xl w-full p-8 shadow-2xl">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-900">Course Preview</h3>
+                <button onclick="closeModal()" class="text-gray-400 hover:text-gray-600 text-3xl">&times;</button>
+            </div>
+            <div class="bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl h-96 flex items-center justify-center relative overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-br from-blue-600/20 to-indigo-600/20"></div>
+                <button class="relative z-10 w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-xl">
+                    <i class="fas fa-play text-blue-600 text-2xl ml-1"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleAccordion(id) {
+            const content = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.classList.remove('fa-plus');
+                icon.classList.add('fa-minus');
+            } else {
+                content.classList.add('hidden');
+                icon.classList.remove('fa-minus');
+                icon.classList.add('fa-plus');
+            }
+        }
+
+        function openModal() {
+            document.getElementById('videoModal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('videoModal').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
+
